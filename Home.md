@@ -8,6 +8,7 @@ The script uses the mysql.connector module to establish a connection to a MySQL 
 **Members():** Displays options specific to registered members, such as registration, login, or returning to the main menu.
 **Nonmembers():** Provides options for non-members, typically limited to loan-related activities.
 **Admin():** Although currently commented out, this function likely provides access to administrative functions such as checking the cooperative's balance or managing member data.
+
 Member Operations:
 **Reg()**: Registers a new member by collecting their details (such as name, phone number, and address) and storing them in the database.
 **Login(): **Allows registered members to log in using their member ID and password. Upon successful login, members can access their account details and perform transactions like depositing money, taking loans, or repaying loans.
