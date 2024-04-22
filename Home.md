@@ -9,13 +9,13 @@ The script uses the mysql.connector module to establish a connection to a MySQL 
 **Nonmembers():** Provides options for non-members, typically limited to loan-related activities.
 **Admin():** Although currently commented out, this function likely provides access to administrative functions such as checking the cooperative's balance or managing member data.
 
-Member Operations:
-**Reg()**: Registers a new member by collecting their details (such as name, phone number, and address) and storing them in the database.
-**Login(): **Allows registered members to log in using their member ID and password. Upon successful login, members can access their account details and perform transactions like depositing money, taking loans, or repaying loans.
-**Homepage():** After logging in, members are presented with a homepage displaying their account balance and options to deposit money, take or repay loans, and more.
-**Deposit():** Enables members to deposit money into their account. The script likely includes validation to ensure the deposit amount is within limits and prompts for password authentication.
-**Repay():** Allows members to repay an active loan. Similar to deposit(), this function may include validation and password authentication.
-**Loan():** Enables members to take a loan, with different interest rates applied based on membership status.
+### Member Operations:
+Reg(): Registers a new member by collecting their details (such as name, phone number, and address) and storing them in the database.
+Login(): Allows registered members to log in using their member ID and password. Upon successful login, members can access their account details and perform transactions like depositing money, taking loans, or repaying loans.
+Homepage(): After logging in, members are presented with a homepage displaying their account balance and options to deposit money, take or repay loans, and more.
+Deposit(): Enables members to deposit money into their account. The script likely includes validation to ensure the deposit amount is within limits and prompts for password authentication.
+Repay(): Allows members to repay an active loan. Similar to deposit(), this function may include validation and password authentication.
+Loan(): Enables members to take a loan, with different interest rates applied based on membership status.
 
 ### Non-member Operations:
 Similar to member operations, but likely limited to taking loans and repaying loans. Non-members may have different interest rates or loan limits compared to registered members.
